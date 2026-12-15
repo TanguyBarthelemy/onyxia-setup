@@ -2,7 +2,7 @@
 # Installer maven
 mkdir -p "/home/onyxia/work/software"
 
-curl -Lo /home/onyxia/work/software/apache-maven-3.10-bin.tar.gz https://dlcdn.apache.org/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.tar.gz
+curl -Lo /home/onyxia/work/software/apache-maven-3.10.3-bin.tar.gz https://dlcdn.apache.org/maven/maven-3/3.10.3/binaries/apache-maven-3.10.3-bin.tar.gz
 tar xvf /home/onyxia/work/software/apache-maven-3.10.3-bin.tar.gz -C /home/onyxia/work/software/
 
 cat << 'EOF' >> ~/.bashrc
